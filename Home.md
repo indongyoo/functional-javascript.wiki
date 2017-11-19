@@ -48,13 +48,13 @@
         7. 유명(named) 함수
         8. 유명 함수를 이용한 재귀
         9. 자바스크립트에서 재귀의 아쉬움
-    3. 함수실행과인자그리고점다시보기
+    3. 함수 실행과 인자 그리고 점 다시보기
         1. () 다시 보기
         2. 인자 다시 보기
         3. this 다시 보기
         4. call, apply 다시 보기
         5. call의 실용적 사례
-    4. if else||&& 삼항 연산자 다시 보기
+    4. if else || && 삼항 연산자 다시 보기
         1. if의 괄호
         2. || &&
         3. 삼항 연산자
@@ -69,10 +69,10 @@
         3. 화살표 함수의 실용 사례
         4. 화살표 함수 재귀
     7. 정리
-3. [Underscore.js를 직접 만들며 함수형 자바스크립트의 뼈대 익히기  (미리보기)](3.-Underscore.js를-직접-만들며-함수형-자바스크립트의-뼈대-익히기)
+3. Underscore.js를 직접 만들며 함수형 자바스크립트의 뼈대 익히기
     1. [Underscore.js 소개 (미리보기)](3.1-Underscore.js-소개)
         1. Underscore.js 간단히 써보기
-        2. Underscore.js vs. Lodash
+        2. Underscore.js vs Lodash
         3. 지연 평가 1 (take)
         4. 지연 평가 2 (map->map->map)
         5. 지연 실행
@@ -80,7 +80,7 @@
         7. 지원 환경, 용량, 추가 기능 비교
         8. Underscore.js와 Lodash 비교 정리
         9. Underscore.js를 만드는 이유
-    2. [_.map, _.each 구현하기 (미리보기)](3.2-_.map,-_.each)
+    2. _.map과 _.each 구현하기
         1. ArrayLike와 Underscore.js의 콘셉트
         2. _.map 만들기
         3. 쓸모 없어 보이는 함수 사용하기

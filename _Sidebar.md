@@ -13,9 +13,9 @@
     5. 함수 실행의 괄호
     6. 화살표 함수
     7. 정리
-3. [Underscore.js를 직접 만들며 함수형 자바스크립트의 뼈대 익히기](3.-Underscore.js를-직접-만들며-함수형-자바스크립트의-뼈대-익히기)
-    1. [Underscore.js 소개](3.1-Underscore.js-소개)
-    2. [_.map, _.each 구현하기](3.2-_.map,-_.each)
+3. Underscore.js를 직접 만들며 함수형 자바스크립트의 뼈대 익히기
+    1. [Underscore.js 소개 (미리보기)](3.1-Underscore.js-소개)
+    2. _.map과 _.each 구현하기
     3. _.filter, _.reject, _.find, _.some, _.every 만들기
     4. _.reduce 만들기
     5. 좀 더 발전시키기
